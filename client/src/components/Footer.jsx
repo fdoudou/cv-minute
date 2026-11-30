@@ -3,7 +3,7 @@ import applogo from "../assets/logo-cvminute.webp";
 
 const Footer = () => {
     return (
-        <footer className="fmld-pdg-16 accent- fmld-relative" style={{bottom: "0px"}}>
+        <footer className="fmld-pdg-16 fmld-relative" style={{bottom: "0px"}}>
             <div className="max-w-6xl mx-auto px-6 grid md:grid-cols-4 gap-10 text-center md:text-left">
               {/* <!-- Brand --> */}
               <div>
