@@ -10,7 +10,7 @@ export default function SummaryForm({ cvData, setCvData }) {
   };
 
   return (
-    <div className="space-y-6 rounded-xl">
+    <div className="space-y-6 rounded-xl  tab">
       {/* Personal Identity Fields */}
       <h2 className='text-lg font-semibold mb-4 text-gray-800-'>Informations personnelles</h2>
       <p className='text-sm'>Commencez par renseigner vos informations personnelles</p>

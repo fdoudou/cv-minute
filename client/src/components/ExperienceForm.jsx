@@ -10,26 +10,39 @@ export default function ExperienceForm({ cvData, setCvData }) {
   };
 
   return (
-    <div className="space-y-6 rounded-xl">
+    <div className="space-y-6 rounded-xl  tab">
       {/* Dynamic List Block Controls */}
       <div>
         <div className="flex justify-between items-center mb-2 mt-4">
           <h3 className="text-lg font-semibold mb-4 text-gray-700">Parcours professionnel</h3>
           {/* <p className='text-sm'>Ajoutez votre expérience professionnelle.</p> */}
 
-          <button type="button" onClick={addExperience} className="text-xs bg-gray-100 text-blue-600 px-2 py-1 rounded border border-blue-200 hover:bg-blue-50">
-            + Ajouter une experience
+          <button type="button" onClick={addExperience} className="text-xs bg-gray-100 text-blue-600 px-3 py-1 rounded border border-blue-200 hover:bg-blue-50">
+            + Ajouter experience
           </button>
         </div>
+        {cvData.experience.length === 0 && (
+          <div className='text-gray-500 text-sm text-center mb-4 mt-4 p-6'>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-briefcase w-12 h-12 mx-auto mb-3 text-gray-300" aria-hidden="true"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path><rect width="20" height="14" x="2" y="6" rx="2"></rect></svg>
+            <p className=''>
+              Aucune expérience professionnelle n’a été ajoutée.
+            </p>
+            <p className=''>
+            Cliquez sur « Ajouter une expérience » pour en ajouter.
+            </p>
+          </div>  
+        )}
         {cvData.experience.map((exp, index) => (
-          <div key={index} className="p-3 bg-gray-50 border rounded mb-2 space-y-2">
+          <div key={index} className="p-3 bg-gray-50 border rounded mt-2 mb-2 space-y-2">
             <span className="flex justify-between items-center gap-1 mb-2 mt-2">
               <strong className='text-xs font-medium text-gray-700 uppercase'>Experience {index + 1}</strong>
               <button type="button" onClick={() => {
                 const updated = [...cvData.experience];
                 updated.splice(index, 1);
                 setCvData({ ...cvData, experience: updated });
-              }} className="text-xs bg-gray-100 text-red-600 px-2 py-2 rounded border border-red-200 hover:bg-red-50">Supprimer</button>
+              }} className="text-xs bg-gray-100- text-red px-2 py-2 rounded border border-red-200 hover:bg-red-50">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trash2 lucide-trash-2 size-4" aria-hidden="true"><path d="M10 11v6"></path><path d="M14 11v6"></path><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"></path><path d="M3 6h18"></path><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path></svg>
+              </button>
             </span>
             
             <span className="flex justify-between items-center gap-1 mb-2 mt-2">
@@ -77,9 +90,6 @@ export default function ExperienceForm({ cvData, setCvData }) {
                     setCvData({ ...cvData, experience: updated });
                   }} className="mt-1 w-full border rounded px-4 py-4 text-sm focus:ring-2 focus:ring-blue-500" placeholder='Rédigez un résumé professionnel percutant qui met en avant vos principaux atouts et vos objectifs de carrière...'/>
             </span>
-            <p className='text-sm'>
-              Conseil : Indiquez le nom de l'entreprise, votre poste, les dates de début et de fin, ainsi qu'une brève description de vos responsabilités et réalisations.
-            </p>
           </div>
         ))}
       </div>
