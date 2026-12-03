@@ -26,7 +26,7 @@ function Home() {
                     <a href="/builder" className="px-6 py-3 btn fmld-round fmld-pdg-8 hover:bg-blue-700 transition">Créer mon CV</a>
                     <a href="/login" className="px-6 py-3 border border-blue-400 text-primary btn- fmld-round fmld-pdg-8 hover:bg-blue-600 transition transparent"> <span className="">Se Connecter</span></a>
                 </div>
-                <div class="flex items-center gap-4 mt-8 mx-auto text-gray-600"><img alt="" style={{height:"30px"}} class="h-8" src={usergroup}/> Trusted by 0 people</div>
+                <div class="flex items-center gap-4 mt-8 mx-auto text-gray-600"><img alt="" style={{height:"30px"}} class="h-8" src={usergroup}/>Approuvé par des centaines de personnes</div>
             </div>
         </section>
         
@@ -63,27 +63,35 @@ function Home() {
                         <p className="mt-2 text-gray-600">Délais d'exécution rapides pour votre entreprise.</p>
                     </div>
                 </div>
+
+                <div className="mt-6 flex wrap gap-2 justify-center">
+                    <a href="/builder" className="px-6 py-3 btn fmld-round fmld-pdg-8 hover:bg-blue-700 transition">Créer mon CV maintenant</a>
+                </div>
             </div>
         </section>
 
         <section className="py-20 flex flex-col justify-center items-center px-6">
-            <div className="max-w-2xl relative grid-c-1 grid-center justify-center items-center">
+            <div className="max-w-5xl relative grid- justify-center items-center">
                 <h2 className="text-5xl text-slate-700 font-bold leading-tight text-center">
                     Plusieurs modéles de CV disponibles
                 </h2>
-                <p className="mt-4 text-lg text-gray-300- text-center">
+                <p className="max-w-2xl mt-4 text-lg text-gray-300- text-center">
                     Choisis parmis nos différents modèles personnalisables, conçus avec soin et optimisés ATS et crées ton CV sans attendre.
                 </p>
                 <div className="mt-6 flex wrap gap-2 justify-center">
-                    <div className=''>
+                    <div className='border shadow-lg- rounded-xl bg-white hover:shadow-xl transition'>
                         <img src={template01} width={"100%"} className=''/>
                     </div>
-                    <div className=''>
+                    <div className='border shadow-lg- rounded-xl bg-white hover:shadow-xl transition'>
                         <img src={template02} width={"100%"} className=''/>
                     </div>
-                    <div className=''>
+                    <div className='border shadow-lg- rounded-xl bg-white hover:shadow-xl transition'>
                         <img src={template03} width={"100%"} className=''/>
                     </div>
+                </div>
+
+                <div className="mt-6 flex wrap gap-2 justify-center">
+                    <a href="/templates" className="px-6 py-3 btn fmld-round fmld-pdg-8 hover:bg-blue-700 transition">Choisir mon modele de CV</a>
                 </div>
             </div>
         </section>
@@ -91,7 +99,7 @@ function Home() {
         <section className="py-20 flex flex-col justify-center items-center px-6">
             <div className="max-w-2xl relative grid-c-1 grid-center justify-center items-center">
                 <h2 className="text-5xl text-slate-700 font-bold leading-tight">
-                    Editeur de CV avec IA intégré
+                    Obtiens un CV optimisé ATS
                 </h2>
                 <p className="mt-4 text-lg text-gray-300-">
                     Notre processus simplifié vous permet de créer un CV professionnel en quelques minutes, grâce à des outils et fonctionnalités intelligents basés sur l’IA.
@@ -105,6 +113,33 @@ function Home() {
                     <div className=''>
                         <img src={robot} width={"100%"} className=''/>
                     </div>
+                </div>
+                <div className="mt-6 flex wrap gap-2 justify-center">
+                    <a href="/builder" className="px-6 py-3 btn fmld-round fmld-pdg-8 hover:bg-blue-700 transition">Créer mon CV gratuitement</a>
+                </div>
+            </div>
+        </section>
+
+        <section className="py-20 flex flex-col justify-center items-center px-6">
+            <div className="max-w-2xl relative grid-c-1 grid-center justify-center items-center">
+                <h2 className="text-5xl text-slate-700 font-bold leading-tight">
+                    Editeur de CV avec IA intégré
+                </h2>
+                {/* <p className="mt-4 text-lg text-gray-300-">
+                    Notre processus simplifié vous permet de créer un CV professionnel en quelques minutes, grâce à des outils et fonctionnalités intelligents basés sur l’IA.
+                </p> */}
+                <div className="mt-6 grid md:grid-cols-2 gap-10">
+                    <div className=''>
+                        <p className="text-lg text-gray-300- text-justify">
+                            Notre processus simplifié vous permet de créer un CV professionnel en quelques minutes, grâce à des outils et fonctionnalités intelligents basés sur l’IA.
+                        </p>
+                    </div>
+                    <div className=''>
+                        <img src={robot} width={"100%"} className=''/>
+                    </div>
+                </div>
+                <div className="mt-6 flex wrap gap-2 justify-center">
+                    <a href="/builder" className="px-6 py-3 btn fmld-round fmld-pdg-8 hover:bg-blue-700 transition">Créer mon CV gratuitement</a>
                 </div>
             </div>
         </section>
@@ -179,7 +214,7 @@ function Home() {
         </section>
         
         <section className="py-20 flex flex-col justify-center items-center px-6">
-            <h3 className="font-semibold text-xl text-blue-600-">
+            <h3 className="font-semibold text-3xl text-slate-700">
                 Moyens de paiement 
             </h3>
             <div className="max-w-2xl grid md:grid-cols-3 gap-10 items-center justify-center">

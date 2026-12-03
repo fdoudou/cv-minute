@@ -18,11 +18,11 @@ function Register(props) {
       
     }
   return (
-      <main className={`fmld-mrg-16 bkgd-${theme} grid-c-1 grid-center items-center justify-center fmld-pdg fmld-rounded`}>
-        <h1 className="text-center">{connectType == "signup"? "Créer un compte":"Connexion"}</h1>
-        <form id="registration-form" action="" method="post" className="fmld-width-100 fmld-centered">
+      <main className="py-20 flex flex-col justify-center items-center px-6">
+        <form id="registration-form" action="" method="post" className="mt-4 max-w-2xl relative grid-c-1 grid-center justify-center items-center">
+          <h1 className="text-5xl text-slate-700 font-bold leading-tight">{connectType == "signup"? "Créer un compte":"Connexion"}</h1>
           {connectType == "signup"&&
-          <div className="fmld-pdg-top-bottom fmld-width-100">
+          <div className="mt-4 fmld-width-100">
             <label htmlFor="email" className="form-label fmld-medium fmld-pdg-top-bottom">
               Nom d'utilisateur (adresse email)
             </label>

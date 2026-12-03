@@ -11,6 +11,9 @@
   --shadow:
     rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
     
+    --color-purple-600: oklch(55.8% .288 302.321);
+    --color-purple-700: oklch(49.6% .265 301.924);
+    --color-blue-50: oklch(97% .014 254.604);
   --primary: #5044e5;
   --secondary: #e2cab0;
   --white: #fff;
@@ -60,7 +63,7 @@
 }
 
 #root {
-  width: 1126px;
+  /* width: 1126px; */
   max-width: 100%;
   margin: 0 auto;
   min-height: 100svh;
@@ -369,7 +372,7 @@ a {
   border-radius: 180px !important;
 }
 
-.fmld-rounded {
+.rounded {
   border-radius: 6px;
 }
 
@@ -1759,6 +1762,10 @@ button,
     background-color: rgb(37 99 235 / 0.3)
   }
 
+  .bg-blue-50 {
+    background-color: var(--color-blue-50);
+  }
+
   .bg-gray-100 {
     --tw-bg-opacity: 1;
     background-color: rgb(243 244 246 / var(--tw-bg-opacity, 1))
@@ -1792,6 +1799,10 @@ button,
     object-fit: cover
   }
 
+  .p-3 {
+    padding: 1rem;
+  }
+
   .p-5 {
     padding: 1.25rem
   }
@@ -1813,6 +1824,10 @@ button,
   .py-5 {
     padding-top: 1.5rem;
     padding-bottom: 1.5rem
+  }
+
+  .px-3 {
+    padding-inline: 0.5rem;
   }
 
   .px-4 {
@@ -1898,6 +1913,10 @@ button,
   .text-white {
     --tw-text-opacity: 1;
     color: rgb(255 255 255 / var(--tw-text-opacity, 1))
+  }
+
+  .text-purple-700 {
+    color: var(--color-purple-700);
   }
 
   .text-blue-400,a:target {
@@ -2160,3 +2179,10 @@ button,
   body {
     counter-reset: h3;
   }
+
+  
+.flex-5 {display: flex;flex: 1 1 41.6667%}
+
+.tab {
+  display: none;
+}

@@ -5,10 +5,11 @@ import CVPreview from './components/CVPreview';
 
 function Builder() {
   const [cvData, setCvData] = useState({
-    personalInfo: { fullName: '', email: '', phone: '', location: '', website: '', summary: '' },
+    personalInfo: { fullname: '', email: '', phone: '', address: '', website: '', linkedin: '', summary: '' },
     experience: [],
     education: [],
     skills: [],
+    projects: [],
     themeColor: '#3b82f6'
   });
 
@@ -25,8 +26,8 @@ function Builder() {
 
       <section className="grid md:grid-cols-2 gap-10 py-6 mx-auto w-full px-6">
         {/* Input Panel */}
-        <div className="w-full md:w-1/2 bg-white rounded-lg shadow p-6 overflow-y-auto max-h-[85vh]">
-          <h2 className="text-lg font-semibold mb-4 text-gray-700">Resume Details</h2>
+        <div className="w-full md:w-1/2 bg-white rounded shadow- p-6 overflow-y-auto max-h-[85vh]">
+          {/* <h2 className="text-lg font-semibold mb-4 text-gray-700">Resume Details</h2> */}
           <EditorForm cvData={cvData} setCvData={setCvData} />
         </div>
 
