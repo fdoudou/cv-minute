@@ -8,7 +8,7 @@ import SkillsForm from './SkillsForm';
 
 export default function EditorForm({ cvData, setCvData }) {
   let currentIndex= 0;
-  const showTab = (n) => {
+  function showTab(n) {
     let tab, next, prev, back;
     tab = document.getElementsByClassName("tab");
     next = document.getElementById("next-btn");
@@ -27,15 +27,15 @@ export default function EditorForm({ cvData, setCvData }) {
 
   function goTo(n) {
     let tab = document.getElementsByClassName("tab");
+    if (currentIndex + n >= tab.length || currentIndex + n < 0) {
+      return;
+    }
     tab[currentIndex].style.display = "none";
     currentIndex = currentIndex + n;
     showTab(currentIndex);
-    if (currentIndex <= tab.length || currentIndex > 0) {
-      return;
-    }
   }
   
-  useEffect(() => {showTab(currentIndex);}, [currentIndex]);
+  useEffect(() => {goTo(currentIndex);}, []);
   return (
     <div className="space-y-6 rounded-xl">
       <div className="flex justify-between- items-center gap-1 mb-2 mt-4">
